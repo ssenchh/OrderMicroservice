@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderMicroservice", "OrderMicroservice\OrderMicroservice.csproj", "{8BD9BB26-40DB-491D-BD3D-E656CE778F1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderMicroservice.Domain", "OrderMicroservice.Domain\OrderMicroservice.Domain.csproj", "{F42F9F09-E5D3-40E8-8911-D6E5F8DA57CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C7E7EA53-A029-4A02-BFE1-EA22BA4E4018}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderMicroservice.Data", "OrderMicroservice.Data\OrderMicroservice.Data.csproj", "{EF6C5AAF-FAF6-4A59-9B64-DBEF20E30DCB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrderMicroservice.Tests", "OrderMicroservice.Tests\OrderMicroservice.Tests.csproj", "{9B7D3D2D-1819-4CCE-9804-0AB33DC170F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BD9BB26-40DB-491D-BD3D-E656CE778F1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BD9BB26-40DB-491D-BD3D-E656CE778F1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BD9BB26-40DB-491D-BD3D-E656CE778F1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BD9BB26-40DB-491D-BD3D-E656CE778F1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F42F9F09-E5D3-40E8-8911-D6E5F8DA57CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F42F9F09-E5D3-40E8-8911-D6E5F8DA57CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F42F9F09-E5D3-40E8-8911-D6E5F8DA57CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F42F9F09-E5D3-40E8-8911-D6E5F8DA57CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF6C5AAF-FAF6-4A59-9B64-DBEF20E30DCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF6C5AAF-FAF6-4A59-9B64-DBEF20E30DCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF6C5AAF-FAF6-4A59-9B64-DBEF20E30DCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF6C5AAF-FAF6-4A59-9B64-DBEF20E30DCB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B7D3D2D-1819-4CCE-9804-0AB33DC170F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B7D3D2D-1819-4CCE-9804-0AB33DC170F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B7D3D2D-1819-4CCE-9804-0AB33DC170F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B7D3D2D-1819-4CCE-9804-0AB33DC170F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
